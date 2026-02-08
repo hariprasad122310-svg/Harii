@@ -1,232 +1,79 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Responsive Page</title>
 
-  <style>
-    body {
-      margin: 0;
-      height: 100vh;
-      font-family: "Poppins", sans-serif;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-    }
 
-    .question-container {
-      text-align: center;
-      width: 100%;
-      padding: 1rem;
-    }
+.question-container (
 
-    .local-gif {
-      max-width: 300px;
-      width: 100%;
-      border-radius: 18px;
-      margin-bottom: 2rem;
-    }
+}
 
-    .question {
-      font-size: 3rem;
-      margin-bottom: 1rem;
-    }
+1,003
 
-    .button-container {
-      display: flex;
-      justify-content: center;
-      gap: 1.2rem;
-      flex-wrap: wrap;
-    }
+151
 
-    .btn {
-      border: none;
-      border-radius: 50px;
-      padding: 14px 24px;
-      font-size: 18px;
-      background-color: #ff54a4;
-      color: white;
-      cursor: pointer;
-      box-shadow: 8px 4px 15px rgba(255, 187, 129, 0.85);
-    }
+position: absolute;
 
-    @media (max-width: 480px) {
-      .question {
-        font-size: 2rem;
-      }
-      .local-gif {
-        max-width: 220px;
-      }
-    }
-  </style>
-</head>
+top: 40%;
 
-<body>
-  <div class="question-container">
-    <img
-      class="local-gif"
-      src="https://media.giphy.com/media/ICOgUNjpvO0PC/giphy.gif"
-    />
-    <div class="question">Do you like this?</div>
-    <div class="button-container">
-      <button class="btn">Yes</button>
-      <button class="btn">No</button>
-    </div>
-  </div>
-</body>
-</html><!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Responsive Page</title>
+left: 50%;
 
-  <style>
-    body {
-      margin: 0;
-      height: 100vh;
-      font-family: "Poppins", sans-serif;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-    }
+transition: 0.25;
 
-    .question-container {
-      text-align: center;
-      width: 100%;
-      padding: 1rem;
-    }
+Local-gif (
 
-    .local-gif {
-      max-width: 300px;
-      width: 100%;
-      border-radius: 18px;
-      margin-bottom: 2rem;
-    }
+width: 100%;
 
-    .question {
-      font-size: 3rem;
-      margin-bottom: 1rem;
-    }
+max-width: 300px;
 
-    .button-container {
-      display: flex;
-      justify-content: center;
-      gap: 1.2rem;
-      flex-wrap: wrap;
-    }
+border-radius: 18px;
 
-    .btn {
-      border: none;
-      border-radius: 50px;
-      padding: 14px 24px;
-      font-size: 18px;
-      background-color: #ff54a4;
-      color: white;
-      cursor: pointer;
-      box-shadow: 8px 4px 15px rgba(255, 187, 129, 0.85);
-    }
+display: block;
 
-    @media (max-width: 480px) {
-      .question {
-        font-size: 2rem;
-      }
-      .local-gif {
-        max-width: 220px;
-      }
-    }
-  </style>
-</head>
+margin: 8 auto 3rem auto;
 
-<body>
-  <div class="question-container">
-    <img
-      class="local-gif"
-      src="https://media.giphy.com/media/ICOgUNjpvO0PC/giphy.gif"
-    />
-    <div class="question">Do you like this?</div>
-    <div class="button-container">
-      <button class="btn">Yes</button>
-      <button class="btn">No</button>
-    </div>
-  </div>
-</body>
-</html><!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Responsive Page</title>
+pointer-events: none;
 
-  <style>
-    body {
-      margin: 0;
-      height: 100vh;
-      font-family: "Poppins", sans-serif;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-    }
+.question {
 
-    .question-container {
-      text-align: center;
-      width: 100%;
-      padding: 1rem;
-    }
+}
 
-    .local-gif {
-      max-width: 300px;
-      width: 100%;
-      border-radius: 18px;
-      margin-bottom: 2rem;
-    }
+font-size: 3.5rem;
 
-    .question {
-      font-size: 3rem;
-      margin-bottom: 1rem;
-    }
+margin-bottom: 1rem;
 
-    .button-container {
-      display: flex;
-      justify-content: center;
-      gap: 1.2rem;
-      flex-wrap: wrap;
-    }
+.button-container {
 
-    .btn {
-      border: none;
-      border-radius: 50px;
-      padding: 14px 24px;
-      font-size: 18px;
-      background-color: #ff54a4;
-      color: white;
-      cursor: pointer;
-      box-shadow: 8px 4px 15px rgba(255, 187, 129, 0.85);
-    }
+}
 
-    @media (max-width: 480px) {
-      .question {
-        font-size: 2rem;
-      }
-      .local-gif {
-        max-width: 220px;
-      }
-    }
-  </style>
-</head>
+display: flex;
 
-<body>
-  <div class="question-container">
-    <img
-      class="local-gif"
-      src="https://media.giphy.com/media/ICOgUNjpvO0PC/giphy.gif"
-    />
-    <div class="question">Do you like this?</div>
-    <div class="button-container">
-      <button class="btn">Yes</button>
-      <button class="btn">No</button>
-    </div>
-  </div>
-</body>
-</html>https://github.com/hariprasad122310-svg/Harii.git
+justify-content: center;
+
+gap: 1.5rem;
+
+.btn {
+
+}
+
+position: absolute;
+
+border: none;
+
+border-radius: 50px;
+
+padding: 14px 24px;
+
+font-family: "Poppins", sans-serif;
+
+font-size: 18px;
+
+3,308
+
+cursor: pointer;
+
+transition: all 0.3s ease; background-color: #ff54a4;
+
+color: white;
+
+transform: scale(1.05);
+
+box-shadow: 8px 4px 15px
+
+rgba(255, 187, 129, 8.5)
